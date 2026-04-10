@@ -1,0 +1,1 @@
+Чтобы запустить программу, в терминале выполните  `java MainTask1` / `java MainTask2` ИЛИ запустите файл `MainTask1` / `MainTask2` вручную из IDE

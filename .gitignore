@@ -1,0 +1,5 @@
+*.class
+out/
+students.dat
+results.txt
+.vscode/
